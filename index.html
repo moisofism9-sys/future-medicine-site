@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Медицина майбутнього</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      body {
+        background: #1e1e1e;
+        color: #e5e7eb;
+      }
+
+      /* Glow background */
+      body::before {
+        content: "";
+        position: fixed;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(circle, #007acc33, transparent 70%);
+        top: -200px;
+        left: -200px;
+        z-index: -1;
+        animation: moveGlow 10s infinite alternate ease-in-out;
+      }
+      @keyframes moveGlow {
+        to {
+          transform: translate(200px, 150px);
+        }
+      }
+
+      /* Слайдер */
+      .slider {
+        position: relative;
+        width: 100%;
+        max-width: 900px;
+        height: 420px;
+        margin: 0 auto;
+        overflow: hidden;
+        border-radius: 20px;
+        box-shadow: 0 0 40px rgba(0, 122, 204, 0.4);
+      }
+
+      .slide {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        opacity: 0;
+        transition: opacity 1.5s ease-in-out;
+      }
+
+      .slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .slide.active {
+        opacity: 1;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="bg-[#252526] border-b border-[#007acc]">
+      <div
+        class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-xl font-bold text-[#4fc1ff]">Future Medicine</h1>
+        <nav class="space-x-6">
+          <a href="index.html" class="text-[#569cd6]">Home</a>
+          <a href="neuro.html" class="hover:text-[#4fc1ff]">Нейротехнології</a>
+          <a href="regen.html" class="hover:text-[#4fc1ff]"
+            >Регенеративна медицина</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="text-center py-20 px-6">
+      <h1 class="text-4xl md:text-5xl font-bold text-[#4fc1ff] mb-6">
+        Медицина майбутнього
+      </h1>
+
+      <p class="text-gray-400 max-w-3xl mx-auto mb-12">
+        Інноваційні технології, що змінюють підхід до лікування, регенерації та
+        генетичної медицини.
+      </p>
+
+      <!-- Слайдер -->
+      <div class="slider">
+        <div class="slide active">
+          <img src="img/img1.jpg" alt="Medicine 1" />
+        </div>
+
+        <div class="slide">
+          <img src="img/img2.jpg" alt="Medicine 2" />
+        </div>
+
+        <div class="slide">
+          <img src="img/img3.jpg" alt="Medicine 3" />
+        </div>
+
+        <div class="slide">
+          <img src="img/img4.jpg" alt="Medicine 4" />
+        </div>
+      </div>
+    </section>
+
+    <script>
+      let slides = document.querySelectorAll(".slide");
+      let current = 0;
+
+      setInterval(() => {
+        slides[current].classList.remove("active");
+        current = (current + 1) % slides.length;
+        slides[current].classList.add("active");
+      }, 5000);
+    </script>
+  </body>
+</html>

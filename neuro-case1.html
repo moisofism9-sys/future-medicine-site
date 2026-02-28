@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Neuralink — Brain-Computer Interface</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      body {
+        background: #1e1e1e;
+        color: #e5e7eb;
+      }
+
+      /* Glow background */
+      body::before {
+        content: "";
+        position: fixed;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(circle, #007acc33, transparent 70%);
+        top: -200px;
+        left: -200px;
+        z-index: -1;
+        animation: moveGlow 10s infinite alternate ease-in-out;
+      }
+      @keyframes moveGlow {
+        to {
+          transform: translate(200px, 150px);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="bg-[#252526] border-b border-[#007acc]">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between">
+        <a href="index.html" class="text-[#4fc1ff] font-bold"
+          >Future Medicine</a
+        >
+        <a href="neuro.html" class="hover:text-[#4fc1ff]">← Назад</a>
+      </div>
+    </header>
+
+    <section class="max-w-4xl mx-auto px-6 py-20">
+      <!-- Головний заголовок -->
+      <h1 class="text-4xl font-bold text-[#4fc1ff] mb-6 text-center">
+        Проєкт Neuralink
+      </h1>
+      <img
+        src="img/img5.jpg"
+        alt="Neuralink implant"
+        class="float-left mr-6 mb-4 w-56 md:w-64 rounded-xl shadow-lg border border-[#007acc] hover:scale-105 transition duration-300"
+      />
+
+      <p class="text-gray-300 text-justify mb-8">
+        <strong class="text-[#569cd6]">Neuralink</strong> — один із
+        найамбітніших технологічних проєктів сучасності, заснований Ілоном
+        Маском у 2016 році. Його головна мета — створити прямий зв’язок між
+        людським мозком і комп’ютером (Brain-Computer Interface, або
+        <strong>BCI</strong>).
+      </p>
+
+      <!-- Як це працює -->
+      <h2 class="text-2xl font-bold text-[#4fc1ff] mb-4 text-left">
+        Як працює технологія?
+      </h2>
+
+      <p class="text-gray-300 text-justify mb-6">
+        Процес поєднання біології та електроніки складається з кількох ключових
+        етапів:
+      </p>
+
+      <ul class="list-disc list-inside text-gray-300 space-y-4 mb-10">
+        <li>
+          <strong>Імплантат (The Link):</strong>
+          Невеликий пристрій розміром із монету, який замінює частину кістки
+          черепа. Він містить електроніку та акумулятор із бездротовою зарядкою.
+        </li>
+
+        <li>
+          <strong>Гнучкі «нитки»:</strong>
+          Надтонкі нитки (тонші за волосину) з 1024 електродами, що зчитують
+          електричні імпульси нейронів.
+        </li>
+
+        <li>
+          <strong>Робот-хірург:</strong>
+          Спеціально розроблений робот автоматично імплантує електроди в кору
+          головного мозку, уникаючи кровоносних судин.
+        </li>
+
+        <li>
+          <strong>Декодування сигналів:</strong>
+          Чіп передає сигнали через Bluetooth на комп’ютер, де алгоритми
+          перетворюють думки на реальні команди.
+        </li>
+      </ul>
+
+      <!-- Досягнення -->
+      <h2 class="text-2xl font-bold text-[#4fc1ff] mb-4">
+        Досягнення 2024–2026 років
+      </h2>
+
+      <div class="space-y-6 text-gray-300 text-justify">
+        <p>
+          <strong>Перший пацієнт — Ноланд Арбо (2024):</strong>
+          Паралізований нижче плечей пацієнт зміг грати в шахи, Civilization VI
+          та керувати ноутбуком за допомогою думок.
+        </p>
+
+        <p>
+          <strong>«Телепатія»:</strong>
+          Перший комерційний продукт компанії дозволяє людям із втраченою
+          рухливістю спілкуватися та працювати цифровим способом.
+        </p>
+
+        <p>
+          <strong>Проєкт Blindsight (2025–2026):</strong>
+          Розробка технології для відновлення зору шляхом передачі зображення
+          безпосередньо в зорову кору мозку.
+        </p>
+
+        <p>
+          <strong>Масштабування у 2026 році:</strong>
+          Компанія планує перейти до масового виробництва імплантатів і провести
+          понад 1000 нових операцій.
+        </p>
+
+        <p>
+          <strong>Майбутнє спорту та реакції:</strong>
+          Маск заявляє, що в перспективі Neuralink дозволить перевершувати
+          професійних кіберспортсменів, оскільки сигнал передаватиметься
+          напряму, минаючи фізичні обмеження м’язів.
+        </p>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CRISPR-Cas9</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      body {
+        background: #1e1e1e;
+        color: #e5e7eb;
+      }
+
+      /* Glow фон */
+      body::before {
+        content: "";
+        position: fixed;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(circle, #007acc33, transparent 70%);
+        top: -200px;
+        left: -200px;
+        z-index: -1;
+        animation: moveGlow 10s infinite alternate ease-in-out;
+      }
+
+      @keyframes moveGlow {
+        to {
+          transform: translate(200px, 150px);
+        }
+      }
+
+      .fade-page {
+        animation: fadeIn 0.9s ease forwards;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(15px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+
+  <body class="fade-page">
+    <header class="bg-[#252526] border-b border-[#007acc]">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between">
+        <a href="index.html" class="text-[#4fc1ff] font-bold"
+          >Future Medicine</a
+        >
+        <a href="regen.html" class="hover:text-[#4fc1ff]">← Назад</a>
+      </div>
+    </header>
+
+    <section class="max-w-4xl mx-auto px-6 py-20">
+      <!-- Заголовок -->
+      <h1
+        class="text-4xl md:text-5xl font-bold text-[#4fc1ff] mb-8 text-center"
+      >
+        CRISPR-Cas9 — генетичні ножиці майбутнього
+      </h1>
+
+      <!-- Вступ -->
+      <p class="text-lg text-gray-300 leading-relaxed text-justify mb-8">
+        <strong class="text-[#569cd6]">CRISPR-Cas9</strong> — це революційна
+        технологія «генетичних ножиць», яка дозволяє вченим з неймовірною
+        точністю редагувати ДНК будь-якого живого організму. Фактично це функція
+        <strong>«знайти та замінити»</strong> для генетичного коду.
+      </p>
+      <img
+        src="img/img8.jpg"
+        alt="CRISPR gene editing"
+        class="float-right ml-6 mb-4 w-40 md:w-48 rounded-xl shadow-lg border border-[#007acc] hover:scale-105 transition duration-300"
+      />
+
+      <!-- Механіка -->
+      <h2 class="text-2xl font-bold text-[#4fc1ff] mb-4">
+        Механіка втручання: молекулярний рівень
+      </h2>
+
+      <p class="text-gray-300 text-justify mb-6">
+        CRISPR не просто лікує симптоми — він виправляє помилки в самій
+        інструкції з побудови організму.
+      </p>
+
+      <ul
+        class="list-disc list-inside text-gray-300 space-y-4 mb-12 text-justify"
+      >
+        <li>
+          <strong>Навігаційна система (РНК-гід):</strong>
+          створюється фрагмент РНК, який знаходить потрібну послідовність у
+          геномі.
+        </li>
+
+        <li>
+          <strong>Молекулярний скальпель (Cas9):</strong>
+          білок Cas9 розрізає ДНК у строго визначеному місці.
+        </li>
+
+        <li>
+          <strong>Генетична реконструкція:</strong>
+          клітина відновлює розрив, і вчені можуть замінити або вимкнути
+          пошкоджений ген.
+        </li>
+      </ul>
+
+      <!-- Прориви -->
+      <h2 class="text-2xl font-bold text-[#4fc1ff] mb-6">
+        Прориви 2024–2026 років
+      </h2>
+
+      <div class="space-y-6 text-gray-300 text-lg text-justify">
+        <p>
+          <strong>Перемога над серпоподібною анемією:</strong>
+          у 2023–2024 роках схвалені перші ліки на основі CRISPR (Casgevy), що
+          стало історичним проривом у лікуванні спадкових хвороб крові.
+        </p>
+
+        <p>
+          <strong>Протистояння ВІЛ:</strong>
+          у 2025 році з’явилися результати досліджень, де CRISPR використовували
+          для «вирізання» вірусу ВІЛ із заражених клітин.
+        </p>
+
+        <p>
+          <strong>Етичний рубіж:</strong>
+          станом на 2026 рік діє міжнародний мораторій на редагування ембріонів,
+          щоб зміни не передавалися наступним поколінням.
+        </p>
+
+        <p>
+          <strong>Сільське господарство:</strong>
+          CRISPR застосовують для створення культур, стійких до посухи та
+          шкідників, без використання сторонніх генів.
+        </p>
+      </div>
+    </section>
+  </body>
+</html>

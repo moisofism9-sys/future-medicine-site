@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Кохлеарні імплантати</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+      body {
+        background: #1e1e1e;
+        color: #e5e7eb;
+      }
+
+      /* Glow background */
+      body::before {
+        content: "";
+        position: fixed;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(circle, #007acc33, transparent 70%);
+        top: -200px;
+        left: -200px;
+        z-index: -1;
+        animation: moveGlow 10s infinite alternate ease-in-out;
+      }
+      @keyframes moveGlow {
+        to {
+          transform: translate(200px, 150px);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="bg-[#252526] border-b border-[#007acc]">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between">
+        <a href="index.html" class="text-[#4fc1ff] font-bold"
+          >Future Medicine</a
+        >
+        <a href="neuro.html" class="hover:text-[#4fc1ff]">← Назад</a>
+      </div>
+    </header>
+
+    <section class="max-w-4xl mx-auto px-6 py-20">
+      <!-- Головний заголовок -->
+      <h1 class="text-4xl font-bold text-[#4fc1ff] mb-8 text-center">
+        Кохлеарний імплантат
+      </h1>
+
+      <!-- Основний текст -->
+      <p class="text-gray-300 text-justify mb-6">
+        <strong class="text-[#569cd6]">Кохлеарний імплантат</strong> — це
+        складний медичний пристрій, який допомагає людям із важкою втратою слуху
+        або повною глухотою знову чути. На відміну від звичайних слухових
+        апаратів, які лише підсилюють звук, імплантат діє в обхід пошкоджених
+        частин внутрішнього вуха та стимулює слуховий нерв напряму.
+      </p>
+
+      <h2 class="text-2xl font-bold text-[#4fc1ff] mb-4">Як він працює?</h2>
+
+      <p class="text-gray-300 text-justify mb-4">
+        Процес перетворення звуку на сприйняття мозком складається з кількох
+        кроків:
+      </p>
+      <img
+        src="img/img6.jpg"
+        alt="Cochlear implant device"
+        class="float-right ml-8 mb-6 w-64 md:w-80 rounded-xl shadow-xl border border-[#007acc] hover:scale-105 transition duration-300"
+      />
+      <ul
+        class="list-disc list-inside text-gray-300 space-y-3 mb-10 text-justify"
+      >
+        <li>
+          <strong>Зовнішній мікрофон:</strong> вловлює звуки з навколишнього
+          середовища.
+        </li>
+
+        <li>
+          <strong>Мовленнєвий процесор:</strong> аналізує звук і перетворює його
+          в цифрові сигнали.
+        </li>
+
+        <li>
+          <strong>Передавач:</strong> передає сигнали через шкіру на внутрішній
+          приймач.
+        </li>
+
+        <li>
+          <strong>Стимуляція нерва:</strong> електроди у завитці внутрішнього
+          вуха перетворюють цифрову інформацію в електричні імпульси.
+        </li>
+
+        <li>
+          <strong>Сприйняття мозком:</strong> слуховий нерв передає сигнал у
+          мозок, де він інтерпретується як звук.
+        </li>
+      </ul>
+    </section>
+  </body>
+</html>
